@@ -1,0 +1,1741 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Başakşehir Zarif Çiğköfte - En Lezzetli Çiğ Köfte</title>
+    <meta name="description" content="Başakşehir'de en taze ve kaliteli çiğköfte. Zarif Çiğköfte ile lezzet dolu anlar yaşayın.">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* Header - Zarif Çiğköfte benzeri */
+        header {
+            background: #fff;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            padding: 10px 0;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #E4232A;
+            text-decoration: none;
+        }
+
+        .logo img {
+            height: 50px;
+            width: auto;
+            margin-right: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .logo:hover img {
+            transform: scale(1.05);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+        }
+
+        nav a {
+            color: #333;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        nav a:hover {
+            color: #E4232A;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #E4232A;
+            transition: width 0.3s;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .call-button {
+            background: #E4232A;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+
+        .call-button:hover {
+            background: #b71c1c;
+            transform: translateY(-2px);
+        }
+
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .mobile-menu span {
+            width: 25px;
+            height: 3px;
+            background: #E4232A;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        /* Hero Section - Zarif tarzı */
+        .hero {
+            background-image: url('https://www.zarifcigkofte.com/img/bg3.jpg');
+
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 600px;
+            color: white;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            line-height: 1.2;
+        }
+
+        .hero .subtitle {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            opacity: 0.95;
+        }
+
+        .hero .description {
+            font-size: 1.1rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.9;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .btn-primary {
+            background: #fff;
+            color: #E4232A;
+            padding: 15px 35px;
+            border: none;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            padding: 15px 35px;
+            border: 2px solid white;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: #E4232A;
+        }
+
+        /* About Section - Orijinal tasarım */
+        .about {
+            padding: 100px 0;
+            background: #f8f8f8;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            color: #E4232A;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            font-size: 2rem;
+            color: #333;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .quality-points {
+            list-style: none;
+            margin-top: 2rem;
+        }
+
+        .quality-points li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .quality-points li i {
+            color: #4caf50;
+            font-size: 1.3rem;
+            margin-right: 1rem;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .image-placeholder {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(135deg, #E4232A, #ff6b35);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(211, 47, 47, 0.3);
+        }
+
+        /* Menu Section - Orijinal stil */
+        .menu {
+            padding: 100px 0;
+            background: white;
+        }
+
+        .menu-categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .menu-category {
+            background: #fff;
+            border-radius: 20px;
+            padding: 2.5rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid #f0f0f0;
+        }
+
+        .menu-category:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .menu-category h3 {
+            color: #E4232A;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .menu-items {
+            list-style: none;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+
+        .item-info h4 {
+            color: #333;
+            font-size: 1.2rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .item-info p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        .item-price {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #E4232A;
+        }
+
+        /* Video Section */
+        .video-section {
+            padding: 100px 0;
+            background: #f8f8f8;
+        }
+
+        .video-container {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            height: 500px;
+            background: #000;
+            border-radius: 20px;
+            overflow: hidden;
+            margin-top: 3rem;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+
+        .video-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: white;
+            background: linear-gradient(135deg, #333, #555);
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .video-placeholder:hover {
+            background: linear-gradient(135deg, #444, #666);
+        }
+
+        .video-placeholder i {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            color: #E4232A;
+        }
+
+        /* Location Section */
+        .location {
+            padding: 100px 0;
+            background: white;
+        }
+
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: start;
+        }
+
+        .location-info h3 {
+            font-size: 2rem;
+            color: #333;
+            margin-bottom: 2rem;
+        }
+
+        .address-box {
+            background: #f8f8f8;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+        }
+
+        .address-box h4 {
+            color: #E4232A;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .address-box p {
+            font-size: 1.1rem;
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .contact-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border: 2px solid #f0f0f0;
+            text-align: center;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .contact-item:hover {
+            border-color: #E4232A;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(228, 35, 42, 0.15);
+        }
+
+        .contact-item i {
+            font-size: 2rem;
+            color: #E4232A;
+            margin-bottom: 1rem;
+        }
+
+        .contact-item h5 {
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 500px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .location-button-container {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .location-display {
+            margin-bottom: 2rem;
+        }
+
+        .location-display i {
+            font-size: 3rem;
+            color: #E4232A;
+            margin-bottom: 1rem;
+        }
+
+        .location-display h4 {
+            color: #333;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            font-weight: bold;
+        }
+
+        .location-display p {
+            color: #666;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .location-btn {
+            background: #E4232A;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(228, 35, 42, 0.3);
+        }
+
+        .location-btn:hover {
+            background: #b71c1c;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(228, 35, 42, 0.4);
+        }
+
+        .location-btn i {
+            margin-right: 8px;
+            font-size: 1.2rem;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            padding: 4rem 0 2rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+        }
+
+        .footer-section h3 {
+            color: #fff;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-section p {
+            color: #ccc;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            width: 45px;
+            height: 45px;
+            background: #E4232A;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background: #ff6b35;
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #555;
+            padding-top: 2rem;
+            margin-top: 3rem;
+            text-align: center;
+            color: #999;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .mobile-menu {
+                display: flex;
+            }
+
+            nav ul {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: white;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+                padding: 2rem;
+            }
+
+            nav ul.active {
+                display: flex;
+            }
+
+            .logo {
+                font-size: 1.2rem;
+            }
+
+            .logo img {
+                height: 40px;
+                margin-right: 8px;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+
+            .about-grid,
+            .location-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .menu-categories {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 2.5rem;
+            }
+
+            .video-wrapper {
+                height: 300px;
+            }
+
+            .container {
+                padding: 0 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .btn-primary,
+            .btn-secondary {
+                padding: 12px 25px;
+                font-size: 1rem;
+            }
+        }
+
+        /* Advanced Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(211, 47, 47, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 20px rgba(211, 47, 47, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(211, 47, 47, 0);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+            20%, 40%, 60%, 80% { transform: translateX(5px); }
+        }
+
+        @keyframes glow {
+            0% { box-shadow: 0 0 5px rgba(211, 47, 47, 0.5); }
+            50% { box-shadow: 0 0 20px rgba(211, 47, 47, 0.8), 0 0 30px rgba(255, 107, 53, 0.6); }
+            100% { box-shadow: 0 0 5px rgba(211, 47, 47, 0.5); }
+        }
+
+        @keyframes typewriter {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+
+        @keyframes blink {
+            from, to { border-color: transparent; }
+            50% { border-color: #E4232A; }
+        }
+
+        /* Particle Background */
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .particle {
+            position: absolute;
+            background: rgba(211, 47, 47, 0.1);
+            border-radius: 50%;
+            animation: floatParticles 6s infinite linear;
+        }
+
+        @keyframes floatParticles {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Enhanced Hero Animations */
+        .hero-content {
+            animation: slideInLeft 1s ease-out;
+        }
+
+        .hero h1 {
+            overflow: hidden;
+            border-right: 3px solid;
+            white-space: nowrap;
+            animation: typewriter 3s steps(20) 0.5s forwards, blink 0.5s step-end infinite alternate;
+            width: 0;
+        }
+
+        .hero .subtitle {
+            animation: fadeInUp 0.8s ease-out 1.5s both;
+        }
+
+        .hero .description {
+            animation: fadeInUp 0.8s ease-out 2s both;
+        }
+
+        .hero-buttons {
+            animation: fadeInUp 0.8s ease-out 2.5s both;
+        }
+
+        /* Animated Buttons */
+        .btn-primary {
+            position: relative;
+            overflow: hidden;
+            animation: pulse 2s infinite;
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s;
+        }
+
+        .btn-primary:hover::before {
+            left: 100%;
+        }
+
+        .btn-secondary {
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        /* Logo Animation */
+        .logo {
+            transition: all 0.3s ease;
+        }
+
+        .logo:hover {
+            transform: translateY(-2px);
+        }
+
+        .logo img {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        /* Navigation Hover Effects */
+        nav a {
+            position: relative;
+            overflow: hidden;
+        }
+
+        nav a::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(211, 47, 47, 0.1), transparent);
+            transition: left 0.3s;
+        }
+
+        nav a:hover::before {
+            left: 100%;
+        }
+
+        /* Menu Card Animations */
+        .menu-category {
+            animation: scaleIn 0.6s ease-out both;
+            transition: all 0.3s ease;
+        }
+
+        .menu-category:hover {
+            animation: float 2s ease-in-out infinite;
+        }
+
+        .menu-category:nth-child(1) { animation-delay: 0.1s; }
+        .menu-category:nth-child(2) { animation-delay: 0.3s; }
+        .menu-category:nth-child(3) { animation-delay: 0.5s; }
+
+        .menu-item {
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .menu-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(211, 47, 47, 0.05), transparent);
+            transition: left 0.4s ease;
+        }
+
+        .menu-item:hover::before {
+            left: 100%;
+        }
+
+        .menu-item:hover {
+            transform: translateX(10px) scale(1.02);
+            box-shadow: 0 5px 15px rgba(211, 47, 47, 0.2);
+        }
+
+        .item-price {
+            transition: all 0.3s ease;
+        }
+
+        .menu-item:hover .item-price {
+            transform: scale(1.1);
+            color: #ff6b35;
+        }
+
+        /* About Section Animations */
+        .quality-points li {
+            opacity: 0;
+            transform: translateX(-20px);
+            animation: slideInLeft 0.6s ease-out both;
+        }
+
+        .quality-points li:nth-child(1) { animation-delay: 0.2s; }
+        .quality-points li:nth-child(2) { animation-delay: 0.4s; }
+        .quality-points li:nth-child(3) { animation-delay: 0.6s; }
+        .quality-points li:nth-child(4) { animation-delay: 0.8s; }
+
+        .quality-points li i {
+            animation: pulse 2s infinite;
+        }
+
+        .image-placeholder {
+            animation: float 4s ease-in-out infinite;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .image-placeholder::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.1), transparent);
+            animation: rotate 3s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Contact Items Animation */
+        .contact-item {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .contact-item:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 15px 30px rgba(211, 47, 47, 0.2);
+            animation: glow 1s ease-in-out;
+        }
+
+        .contact-item i {
+            animation: bounce 2s infinite;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover i {
+            animation: shake 0.5s ease-in-out;
+            transform: scale(1.2);
+        }
+
+        /* Video Section Animation */
+        .video-placeholder {
+            transition: all 0.3s ease;
+        }
+
+        .video-placeholder:hover {
+            transform: scale(1.02);
+            animation: glow 1s ease-in-out infinite;
+        }
+
+        .video-placeholder i {
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        .video-placeholder:hover i {
+            animation: bounce 0.5s ease-in-out;
+            color: #ff6b35;
+        }
+
+        /* Social Media Icons Animation */
+        .social-links a {
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .social-links a::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255,255,255,0.2);
+            transform: scale(0);
+            border-radius: 50%;
+            transition: transform 0.3s ease;
+        }
+
+        .social-links a:hover::before {
+            transform: scale(1);
+        }
+
+        .social-links a:hover {
+            animation: bounce 0.6s ease-in-out;
+        }
+
+        /* Scroll Progress Bar */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 3px;
+            background: linear-gradient(90deg, #E4232A, #ff6b35);
+            z-index: 1001;
+            transition: width 0.3s ease;
+        }
+
+        /* Loading Animation */
+        .loading-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            opacity: 1;
+            transition: opacity 0.5s ease;
+        }
+
+        .loading-overlay.hide {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 5px solid #f3f3f3;
+            border-top: 5px solid #E4232A;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Enhanced Scroll Animations */
+        .scroll-animate {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        .scroll-animate.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .slide-left {
+            transform: translateX(-100px);
+        }
+
+        .slide-left.active {
+            transform: translateX(0);
+        }
+
+        .slide-right {
+            transform: translateX(100px);
+        }
+
+        .slide-right.active {
+            transform: translateX(0);
+        }
+
+        .scale-in {
+            transform: scale(0.8);
+        }
+
+        .scale-in.active {
+            transform: scale(1);
+        }
+
+        /* Responsive Animation Adjustments */
+        @media (max-width: 768px) {
+            .hero h1 {
+                animation: fadeInUp 1s ease-out both;
+                width: auto;
+                border: none;
+            }
+            
+            .particles {
+                display: none;
+            }
+            
+            .menu-category:hover {
+                animation: none;
+            }
+            
+            .image-placeholder {
+                animation: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loading">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Particles Background -->
+    <div class="particles" id="particles"></div>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo">
+                    <img src="https://www.zarifcigkofte.com/img/logo.png" alt="Zarif Çiğköfte Logo">
+                    Başakşehir Zarif Çiğköfte
+                </a>
+                <nav>
+                    <ul>
+                        <li><a href="#ana-sayfa">Ana Sayfa</a></li>
+                        <li><a href="#hakkimizda">Hakkımızda</a></li>
+                        <li><a href="#menu">Menü</a></li>
+                        <li><a href="#video">Video</a></li>
+                        <li><a href="#iletisim">İletişim</a></li>
+                    </ul>
+                </nav>
+                <a href="tel:05519766946" class="call-button" onclick="callPhone()">
+                    <i class="fas fa-phone"></i> Ara
+                </a>
+                <div class="mobile-menu" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="ana-sayfa" class="hero">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h1>Başakşehir<br>Zarif Çiğköfte</h1>
+                <p class="subtitle">En Taze Malzemeler, En Lezzetli Çiğköfte</p>
+                <p class="description">Birinci sınıf kalitedeki malzemeler ve özenli üretim süreciyle hazırlanan, geleneksel lezzetimiz artık Başakşehir'de.</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn-primary">Menümüzü İnceleyin</a>
+                    <a href="#iletisim" class="btn-secondary">İletişime Geçin</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="hakkimizda" class="about">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <h2 class="section-title">Hakkımızda</h2>
+                <p class="section-subtitle">Kalite ve lezzette hiçbir ödün vermeden, geleneksel çiğköfte üretim anlayışımızla sizlere hizmet veriyoruz.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-text scroll-animate slide-left">
+                    <h3>Zarif Çiğköfte Kalite Anlayışı</h3>
+                    <p>Çiğ köfte yapımında kullanılan tüm malzemeler birinci sınıf kalitededir. Yeşillikler, en taze ve kalitelisini bulabilmek amacıyla tek tek özenle seçilir.</p>
+                    <p>Zarif Çiğköfte kendi üretiminde bulunan lavaş ve nar ekşisi gibi ürünler de üstün kalite anlayışıyla üretilir. Tüm üretim süreci özel bir denetleme sistemi ile izlenir.</p>
+                    <ul class="quality-points">
+                        <li><i class="fas fa-check-circle"></i> Birinci sınıf kalite malzemeler</li>
+                        <li><i class="fas fa-check-circle"></i> Özenle seçilmiş taze yeşillikler</li>
+                        <li><i class="fas fa-check-circle"></i> Özel üretim lavaş ve nar ekşisi</li>
+                        <li><i class="fas fa-check-circle"></i> Düzenli denetim ve eğitim</li>
+                    </ul>
+                </div>
+                <div class="about-image scroll-animate slide-right">
+                    <div class="image-placeholder">
+                        <div>
+                            <i class="fas fa-award"></i><br>
+                            Zarif Çiğköfte<br>
+                            <small>Kalite ve Lezzet Garantisi</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <h2 class="section-title">Menümüz</h2>
+                <p class="section-subtitle">Taze malzemeler ile özenle hazırlanan çiğköfte çeşitlerimizi keşfedin</p>
+            </div>
+            <div class="menu-categories">
+                <div class="menu-category scroll-animate scale-in">
+                    <h3>Çiğköfte Çeşitleri</h3>
+                    <ul class="menu-items">
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <h4>Klasik Çiğköfte</h4>
+                                <p>Geleneksel tarifimizle hazırlanan, el yapımı çiğköfte</p>
+                            </div>
+                            <span class="item-price">15 ₺</span>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <h4>Acılı Çiğköfte</h4>
+                                <p>Baharatlı ve acı seven damaklar için özel hazırlanan</p>
+                            </div>
+                            <span class="item-price">16 ₺</span>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <h4>Vegan Çiğköfte</h4>
+                                <p>Tamamen bitki bazlı, sağlıklı alternatifimiz</p>
+                            </div>
+                            <span class="item-price">17 ₺</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="menu-category scroll-animate scale-in">
+                    <h3>Özel Lezzetler</h3>
+                    <ul class="menu-items">
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <h4>Özel Karışım</h4>
+                                <p>Turşu, yeşillik ve soslarla zenginleştirilmiş</p>
+                            </div>
+                            <span class="item-price">20 ₺</span>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <h4>Aile Paketi</h4>
+                                <p>4 kişilik özel hazırlanmış aile porsiyon</p>
+                            </div>
+                            <span class="item-price">65 ₺</span>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <h4>Büyük Boy</h4>
+                                <p>Ekstra porsiyon çiğköfte ve yanında</p>
+                            </div>
+                            <span class="item-price">25 ₺</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="menu-category scroll-animate scale-in">
+                    <h3>İçecekler</h3>
+                    <ul class="menu-items">
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <h4>Taze Ayran</h4>
+                                <p>Ev yapımı, soğuk ayran</p>
+                            </div>
+                            <span class="item-price">8 ₺</span>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <h4>Meyve Suları</h4>
+                                <p>Taze sıkılmış portakal, elma suyu</p>
+                            </div>
+                            <span class="item-price">10 ₺</span>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-info">
+                                <h4>Soğuk İçecekler</h4>
+                                <p>Kola, gazoz, soda çeşitleri</p>
+                            </div>
+                            <span class="item-price">6 ₺</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section id="video" class="video-section">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <h2 class="section-title">Tanıtım Videosu</h2>
+                <p class="section-subtitle">Zarif Çiğköfte'nin hazırlanış sürecini ve kalite anlayışımızı keşfedin</p>
+            </div>
+            <div class="video-container">
+                <div class="video-wrapper">
+                    <div class="video-placeholder" onclick="loadYouTubeVideo()">
+                        <i class="fab fa-youtube"></i>
+                        <h3>YouTube Videosu Yükle</h3>
+                        <p>Tanıtım videonuzu buraya ekleyin</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="iletisim" class="location">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <h2 class="section-title">Bizi Ziyaret Edin</h2>
+                <p class="section-subtitle">Başakşehir'deki mağazamızda sizi ağırlamaktan mutluluk duyarız</p>
+            </div>
+            <div class="location-grid">
+                <div class="location-info scroll-animate slide-left">
+                    <h3>İletişim Bilgileri</h3>
+                    <div class="address-box">
+                        <h4><i class="fas fa-map-marker-alt"></i> Adresimiz</h4>
+                        <p>
+                            Kayabaşı Mah. Evliya Çelebi Cad.<br>
+                            A-2 Blok No: 1-CD<br>
+                            34494 Başakşehir/İstanbul
+                        </p>
+                    </div>
+                    <div class="contact-grid">
+                        <div class="contact-item" onclick="callPhone()">
+                            <i class="fas fa-phone"></i>
+                            <h5>Telefon</h5>
+                            <p>(0551) 976 69 46</p>
+                        </div>
+                        <div class="contact-item" onclick="sendWhatsApp()">
+                            <i class="fab fa-whatsapp"></i>
+                            <h5>WhatsApp</h5>
+                            <p>(0551) 976 69 46</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-container scroll-animate slide-right">
+                    <div class="location-button-container">
+                        <div class="location-display">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h4>Mağaza Konumumuz</h4>
+                            <p>Kayabaşı Mah. Evliya Çelebi Cad.<br>A-2 Blok No: 1-CD<br>34494 Başakşehir/İstanbul</p>
+                        </div>
+                        <button class="location-btn" onclick="openGoogleMaps()">
+                            <i class="fas fa-directions"></i>
+                            Konum için Tıklayın
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Başakşehir Zarif Çiğköfte</h3>
+                    <p>En taze malzemeler ile hazırlanan çiğköfte deneyimi. Kalite ve lezzette hiçbir ödün vermeden sizlere hizmet veriyoruz.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="javascript:sendWhatsApp()"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Hızlı Linkler</h3>
+                    <p><a href="#ana-sayfa" style="color: #ccc; text-decoration: none;">Ana Sayfa</a></p>
+                    <p><a href="#hakkimizda" style="color: #ccc; text-decoration: none;">Hakkımızda</a></p>
+                    <p><a href="#menu" style="color: #ccc; text-decoration: none;">Menü</a></p>
+                    <p><a href="#video" style="color: #ccc; text-decoration: none;">Video</a></p>
+                    <p><a href="#iletisim" style="color: #ccc; text-decoration: none;">İletişim</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>İletişim</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Kayabaşı Mah. Evliya Çelebi Cad. A-2 Blok No: 1-CD</p>
+                    <p><i class="fas fa-phone"></i> (0551) 976 69 46</p>
+                    <p><i class="fab fa-whatsapp"></i> (0551) 976 69 46</p>
+                    <p><i class="fas fa-envelope"></i> info@zarifcigkofte.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Çalışma Saatleri</h3>
+                    <p><strong>Pazartesi - Pazar</strong></p>
+                    <p>10:00 - 23:00</p>
+                    <p style="margin-top: 1rem;"><strong>Teslimat Hizmeti</strong></p>
+                    <p>Ücretsiz teslimat (Min. 30₺)</p>
+                    <p>Ortalama teslimat süresi: 30-45 dk</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Başakşehir Zarif Çiğköfte. Tüm hakları saklıdır. | Tasarım: Modern Web Çözümleri</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const navUl = document.querySelector('nav ul');
+            navUl.classList.toggle('active');
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // YouTube video loading function
+        function loadYouTubeVideo() {
+            const videoContainer = document.querySelector('.video-placeholder');
+            const videoUrl = prompt('YouTube video URL\'sini girin (örn: https://www.youtube.com/watch?v=VIDEO_ID):');
+            
+            if (videoUrl) {
+                let videoId = '';
+                
+                // YouTube URL'den video ID'si çıkarma
+                if (videoUrl.includes('youtube.com/watch?v=')) {
+                    videoId = videoUrl.split('v=')[1].split('&')[0];
+                } else if (videoUrl.includes('youtu.be/')) {
+                    videoId = videoUrl.split('youtu.be/')[1].split('?')[0];
+                } else if (videoUrl.includes('youtube.com/embed/')) {
+                    videoId = videoUrl.split('embed/')[1].split('?')[0];
+                }
+                
+                if (videoId) {
+                    videoContainer.innerHTML = `
+                        <iframe 
+                            width="100%" 
+                            height="100%" 
+                            src="https://www.youtube.com/embed/${videoId}?autoplay=0&controls=1&rel=0" 
+                            title="Zarif Çiğköfte Tanıtım Videosu"
+                            frameborder="0" 
+                            allowfullscreen
+                            style="border-radius: 20px;">
+                        </iframe>
+                    `;
+                } else {
+                    alert('Geçerli bir YouTube URL\'si girin.\n\nÖrnekler:\n- https://www.youtube.com/watch?v=VIDEO_ID\n- https://youtu.be/VIDEO_ID\n- https://www.youtube.com/embed/VIDEO_ID');
+                }
+            }
+        }
+
+        // Telefon arama fonksiyonu
+        function callPhone() {
+            window.location.href = 'tel:05519766946';
+        }
+
+        // WhatsApp mesaj gönderme fonksiyonu
+        function sendWhatsApp() {
+            const message = encodeURIComponent('Merhaba! Zarif Çiğköfte hakkında bilgi almak istiyorum.');
+            window.open(`https://wa.me/905519766946?text=${message}`, '_blank');
+        }
+
+        // Google Maps açma fonksiyonu
+        function openGoogleMaps() {
+            const address = 'Kayabaşı Mah. Evliya Çelebi Cad. A-2 Blok No: 1-CD, 34494 Başakşehir/İstanbul';
+            const encodedAddress = encodeURIComponent(address);
+            
+            // Mobil cihazlarda Google Maps uygulamasını açar, masaüstünde tarayıcıda açar
+            if (navigator.userAgent.match(/iPhone|iPad|iPod|Android/i)) {
+                window.open(`https://maps.google.com/?q=${encodedAddress}`, '_blank');
+            } else {
+                window.open(`https://www.google.com/maps/search/?api=1&query=${encodedAddress}`, '_blank');
+            }
+        }
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        // Scroll animasyonları için elementleri gözlemle
+        document.querySelectorAll('.scroll-animate').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(255, 255, 255, 0.95)';
+                header.style.backdropFilter = 'blur(10px)';
+            } else {
+                header.style.background = '#fff';
+                header.style.backdropFilter = 'none';
+            }
+        });
+
+        // Advanced Animation System
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles');
+            const particleCount = 50;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.width = Math.random() * 10 + 5 + 'px';
+                particle.style.height = particle.style.width;
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 6 + 's';
+                particle.style.animationDuration = (Math.random() * 3 + 3) + 's';
+                particlesContainer.appendChild(particle);
+            }
+        }
+
+        // Scroll Progress Bar
+        function updateScrollProgress() {
+            const scrollProgress = document.getElementById('scroll-progress');
+            const scrollTop = window.pageYOffset;
+            const docHeight = document.body.scrollHeight - window.innerHeight;
+            const scrollPercent = (scrollTop / docHeight) * 100;
+            scrollProgress.style.width = scrollPercent + '%';
+        }
+
+        // Enhanced Loading Animation
+        function hideLoader() {
+            const loader = document.getElementById('loading');
+            setTimeout(() => {
+                loader.classList.add('hide');
+                setTimeout(() => {
+                    loader.style.display = 'none';
+                }, 500);
+            }, 1000);
+        }
+
+        // Counter Animation for Numbers
+        function animateCounter(element, target, duration = 2000) {
+            let start = 0;
+            const increment = target / (duration / 16);
+            
+            function updateCounter() {
+                start += increment;
+                if (start < target) {
+                    element.textContent = Math.floor(start);
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    element.textContent = target;
+                }
+            }
+            updateCounter();
+        }
+
+        // Typewriter Effect
+        function typeWriter(element, text, speed = 50) {
+            let i = 0;
+            element.innerHTML = '';
+            
+            function type() {
+                if (i < text.length) {
+                    element.innerHTML += text.charAt(i);
+                    i++;
+                    setTimeout(type, speed);
+                }
+            }
+            type();
+        }
+
+        // Parallax Effect
+        function parallaxEffect() {
+            const scrolled = window.pageYOffset;
+            const parallaxElements = document.querySelectorAll('.parallax');
+            
+            parallaxElements.forEach(element => {
+                const speed = element.dataset.speed || 0.5;
+                element.style.transform = `translateY(${scrolled * speed}px)`;
+            });
+        }
+
+        // Mouse Trail Effect
+        function createMouseTrail(e) {
+            const trail = document.createElement('div');
+            trail.className = 'mouse-trail';
+            trail.style.left = e.clientX + 'px';
+            trail.style.top = e.clientY + 'px';
+            document.body.appendChild(trail);
+            
+            setTimeout(() => {
+                trail.remove();
+            }, 1000);
+        }
+
+        // Enhanced Scroll Animations - Tek seferlik tanımlama
+        let scrollObserver;
+        
+        function initScrollAnimations() {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            scrollObserver = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        
+                        // Special animations for specific elements
+                        if (entry.target.classList.contains('menu-category')) {
+                            entry.target.style.animationDelay = Math.random() * 0.5 + 's';
+                        }
+                        
+                        // Counter animations for prices
+                        const prices = entry.target.querySelectorAll('.item-price');
+                        prices.forEach(price => {
+                            const value = parseInt(price.textContent);
+                            if (!isNaN(value)) {
+                                animateCounter(price, value, 1000);
+                                price.innerHTML = price.innerHTML.replace(/\d+/, '<span class="price-number">' + value + '</span>');
+                            }
+                        });
+                    }
+                });
+            }, observerOptions);
+            
+            // Scroll animasyonları için elementleri gözlemle
+            document.querySelectorAll('.scroll-animate').forEach(el => {
+                scrollObserver.observe(el);
+            });
+        }
+
+        // Scroll progress bar güncellemesi
+        window.addEventListener('scroll', updateScrollProgress);
+
+        // Sayfa yüklendiğinde animasyonları başlat
+        window.addEventListener('load', function() {
+            // Hide loader
+            hideLoader();
+            
+            // Create particles
+            createParticles();
+            
+            // Initialize scroll animations
+            initScrollAnimations();
+            
+            // Start hero animations
+            const heroTitle = document.querySelector('.hero h1');
+            if (heroTitle) {
+                setTimeout(() => {
+                    heroTitle.style.width = '100%';
+                }, 500);
+            }
+        });
+
+        // Menü öğelerine hover efekti
+        document.querySelectorAll('.menu-item').forEach(item => {
+            item.addEventListener('mouseenter', function() {
+                this.style.backgroundColor = '#f8f8f8';
+                this.style.transform = 'translateX(10px)';
+                this.style.transition = 'all 0.3s ease';
+            });
+            
+            item.addEventListener('mouseleave', function() {
+                this.style.backgroundColor = 'transparent';
+                this.style.transform = 'translateX(0)';
+            });
+        });
+    </script>
+</body>
+</html>
